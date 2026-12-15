@@ -1,0 +1,61 @@
+student_id,branch,cgpa,aptitude_score,coding_score,skills,target_role
+S001,CSE,8.38,75,81,Java;DSA;OOP;Git,Software Developer
+S002,MECH,7.91,76,55,GD&T;ANSYS;Manufacturing,Design Engineer
+S003,IT,7.17,44,59,Testing;Java;SQL;Git,QA Engineer
+S004,MECH,8.79,76,82,AutoCAD;SolidWorks;GD&T;ANSYS,Design Engineer
+S005,CSE,6.16,41,43,Testing;Selenium;Java;SQL;Git,QA Engineer
+S006,ECE,8.14,61,60,C;Embedded Systems;RTOS,Embedded Engineer
+S007,ECE,6.66,42,43,,Embedded Engineer
+S008,EEE,6.23,44,53,C;Embedded Systems,Embedded Engineer
+S009,IT,6.22,43,51,Testing;Selenium,QA Engineer
+S010,MECH,8.21,71,78,AutoCAD;Manufacturing,Design Engineer
+S011,CSE,8.83,95,79,Testing;Selenium;Java,QA Engineer
+S012,IT,7.75,68,75,Java;DSA;OOP,Game Designer
+S013,MECH,5.34,41,38,SolidWorks;Manufacturing,Design Engineer
+S014,EEE,9.9,73,100,C;Microcontrollers;Embedded Systems;RTOS;Electronics,Embedded Engineer
+S015,EEE,6.46,46,51,C;Microcontrollers;Electronics,Embedded Engineer
+S016,ECE,7.6,57,60,C;Microcontrollers;Embedded Systems,Embedded Engineer
+S017,EEE,5.73,23,53,Python,Data Analyst
+S018,ECE,6.73,57,44,C;RTOS;Electronics,Embedded Engineer
+S019,MECH,5.93,47,40,,Design Engineer
+S020,CSE,7.41,84,48,SQL;Power BI;Statistics,Data Analyst
+S021,MECH,6.62,48,26,Python,Data Analyst
+S022,IT,9.33,100,100,Java;DSA;OOP;SQL;Git,Software Developer
+S023,IT,7.92,63,58,Java;DSA;OOP;Git,Software Developer
+S024,ECE,7.13,58,55,DSA,Software Developer
+S025,ECE,9.07,74,99,Embedded Systems;RTOS,Embedded Engineer
+S026,CSE,8.72,89,87,Testing;Selenium;SQL;Git,QA Engineer
+S027,ECE,8.56,59,76,DSA;SQL;Git,Software Developer
+S028,ECE,5.74,34,36,,Embedded Engineer
+S029,CSE,8.81,100,90,Testing;Java;SQL;Git,QA Engineer
+S030,ECE,7.47,72,52,Microcontrollers;Embedded Systems,Embedded Engineer
+S031,IT,9.9,82,99,HTML;JavaScript;React;Git,Web Developer
+S032,ECE,8.1,71,80,C;RTOS,Embedded Engineer
+S033,IT,5.34,29,47,HTML,Web Developer
+S034,CSE,8.95,74,96,Java;DSA;SQL;Git,Software Developer
+S035,EEE,6.42,53,56,Microcontrollers;RTOS,Embedded Engineer
+S036,ECE,5.18,36,46,,Software Developer
+S037,EEE,7.56,50,54,Python;SQL;Excel,Data Analyst
+S038,CSE,7.13,53,61,,Data Scientist
+S039,IT,6.37,66,52,OOP;Git,Software Developer
+S040,EEE,7.42,68,71,RTOS;Electronics,Embedded Engineer
+S041,CSE,6.53,50,36,,Web Developer
+S042,MECH,9.41,69,82,SQL;Excel;Power BI,Data Analyst
+S043,EEE,6.51,53,48,Python,Data Analyst
+S044,ECE,6.36,34,40,C;RTOS,Embedded Engineer
+S045,IT,6.11,60,54,Java,QA Engineer
+S046,EEE,7.83,59,45,C;Microcontrollers;Embedded Systems,Embedded Engineer
+S047,IT,9.26,91,80,Java;DSA;OOP;SQL,Software Developer
+S048,ECE,7.0,71,57,,Software Developer
+S049,IT,8.74,82,72,Java;SQL;Git,Software Developer
+S050,IT,7.85,83,52,Selenium;Java;Git,QA Engineer
+S051,CSE,6.15,43,34,,DevOps Engineer
+S052,ECE,8.55,78,78,C;Microcontrollers;Embedded Systems;RTOS;Electronics,Embedded Engineer
+S053,EEE,5.82,18,39,,Data Analyst
+S054,MECH,8.08,59,70,Excel;Power BI,Data Analyst
+S055,EEE,6.75,65,62,SQL;Power BI;Statistics,Data Analyst
+S056,MECH,5.49,24,41,,Design Engineer
+S057,CSE,5.8,54,40,SQL,Data Scientist
+S058,ECE,7.05,51,55,Java;DSA;OOP,Software Developer
+S059,EEE,8.43,80,86,SQL;Excel;Power BI;Statistics,Data Analyst
+S060,ECE,9.44,97,80,C;Microcontrollers;Embedded Systems;Electronics,Embedded Engineer
