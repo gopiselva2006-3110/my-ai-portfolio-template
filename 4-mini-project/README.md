@@ -1,7 +1,7 @@
 
 # Placement Readiness Analyzer
 
-🚀 **Live Deployment:** https://app-template-kit---44111044-6y7tjf7whqhh8wcig2ep83.streamlit.app/
+🚀 **Live Deployment:** https://my-ai-portfolio-template-grdj7ujypqftx9jspkxmdd.streamlit.app/
 
 
 ## Problem
