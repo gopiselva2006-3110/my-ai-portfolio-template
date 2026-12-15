@@ -1,6 +1,8 @@
 # Placement Readiness Analyzer (AI-02)
 
-**Live app:** _add your Streamlit Community Cloud link here_
+
+**Live app:** https://app-template-kit---44111044-6y7tjf7whqhh8wcig2ep83.streamlit.app/
+
 
 ## Problem
 Score each student's readiness for campus placements, find the skills missing for their target role,
